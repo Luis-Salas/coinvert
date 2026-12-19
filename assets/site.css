@@ -1,0 +1,41 @@
+@font-face { font-family: "Space Grotesk"; font-weight: 500; src: url("SpaceGrotesk-Medium.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Space Grotesk"; font-weight: 700; src: url("SpaceGrotesk-Bold.ttf") format("truetype"); font-display: swap; }
+
+:root {
+  --bg: #0B0C0F; --card: #15171C; --border: #262A33;
+  --text: #F2F1EC; --muted: #9A9CA5; --accent: #7CE0B8;
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg: #F4F3EE; --card: #FFFFFF; --border: #DEDCD4; --text: #0B0C0F; --muted: #565961; --accent: #0B6B48; }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: 32px 24px 64px; }
+h1, h2, .brand { font-family: "Space Grotesk", -apple-system, sans-serif; letter-spacing: -0.02em; }
+h1 { font-size: clamp(36px, 7vw, 56px); line-height: 1.05; margin: 28px 0 16px; }
+h1 em { font-style: normal; color: var(--accent); }
+h2 { font-size: 24px; margin: 40px 0 8px; }
+p, li { color: var(--text); }
+.muted { color: var(--muted); }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+nav .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; color: var(--text); text-decoration: none; margin-right: auto; }
+nav .brand img { width: 36px; height: 36px; border-radius: 9px; }
+nav a { text-decoration: none; padding: 10px 0; }
+
+.lede { font-size: 20px; color: var(--muted); max-width: 34em; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; padding: 0; margin: 28px 0; list-style: none; }
+.facts li { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 16px 18px; }
+.facts strong { display: block; font-family: "Space Grotesk", sans-serif; }
+.shots { display: flex; gap: 16px; margin: 32px 0; }
+.shots img { width: 50%; max-width: 320px; height: auto; border-radius: 22px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 20px 22px; margin: 16px 0; }
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
+footer a { color: var(--muted); }
